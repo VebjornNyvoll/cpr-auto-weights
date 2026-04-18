@@ -1,0 +1,12 @@
+{
+  "cpr-auto-weights": {
+    "settings": {
+      "enabled": "Enable Auto Weights",
+      "enabledHint": "Automatically estimate and apply weights to Cyberpunk Red items.",
+      "weightFieldPath": "Weight field path",
+      "weightFieldPathHint": "Dot-path on the item where the weight (kg) is written. Defaults to the field used by mmuton's Cyberpunk Red Weight System.",
+      "overwriteManual": "Overwrite manual weights",
+      "overwriteManualHint": "If enabled, re-estimate weights even for items where the GM has entered a manual value. Disabled by default so GM overrides are preserved."
+    }
+  }
+}

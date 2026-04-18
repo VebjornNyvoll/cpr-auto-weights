@@ -1,0 +1,48 @@
+{
+  "id": "cpr-auto-weights",
+  "title": "CPR Auto Weights",
+  "description": "Automatically estimates and applies item weights for Cyberpunk Red, integrating with mmuton's Cyberpunk Red Weight System. Weights are derived from item attributes (type, damage, tags, ROF, magazine, etc.) so both core and custom/homebrew items are supported. GMs can override any estimated weight.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Vebjørn Nyvoll",
+      "url": "https://github.com/VebjornNyvoll"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12",
+    "maximum": "13"
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/module.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.89.1",
+          "verified": "0.89.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "mmutons-cyberpunk-red-weight-system",
+        "type": "module"
+      }
+    ]
+  },
+  "url": "https://github.com/VebjornNyvoll/cpr-auto-weights",
+  "manifest": "https://github.com/VebjornNyvoll/cpr-auto-weights/releases/latest/download/module.json",
+  "download": "https://github.com/VebjornNyvoll/cpr-auto-weights/releases/download/v0.1.0/module.zip",
+  "bugs": "https://github.com/VebjornNyvoll/cpr-auto-weights/issues"
+}
